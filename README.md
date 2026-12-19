@@ -40,14 +40,4 @@ A hybrid wireless communication prototype that pairs **Li-Fi** (optical primary 
 * Update Wi-Fi credentials (`ssid`, `password`) and the receiver ESP8266 `IPAddress` before flashing.
 * Keep serial baud rates aligned between the desktop app and the Arduino/ESP8266 firmware, and share a common ground across the hardware.
 
-## Group-02 Members
-| Name | Registration No. |
-| :--- | :--- |
-| Ashishayan Pattanayak | 2301109373 |
-| Chandrasekhar Nahak | 2301109384 |
-| Debasish Tripathy | 2301109385 |
-| Rashmi Ranjan Ojha | 2301109412 |
-| Subhranshu Sekhar Sahu | 2301109434 |
-| Sunidhi Choudhury | 2301109435 |
-| Swadhin Roul | 2301109436 |
-| Swagatika Parida | 2301109437 |
+
