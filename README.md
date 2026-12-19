@@ -13,13 +13,13 @@ A hybrid wireless communication prototype that pairs **Li-Fi** (optical primary 
 
 ### Project Photos
 
-<img width="696" height="530" alt="image" src="https://github.com/user-attachments/assets/38cd5cc1-b40d-4832-a9fd-4b13cf85f9e0" />
-<img width="582" height="683" alt="image" src="https://github.com/user-attachments/assets/2cfb95c6-4e28-467e-86cb-26d5c635f749" />
-<img width="794" height="782" alt="image" src="https://github.com/user-attachments/assets/c36fc330-bd69-40cd-9b04-bdcf62788c7e" />
-<img width="800" height="732" alt="image" src="https://github.com/user-attachments/assets/78c55784-d07a-4886-8434-22b6e3060db7" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/38cd5cc1-b40d-4832-a9fd-4b13cf85f9e0" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/2cfb95c6-4e28-467e-86cb-26d5c635f749" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/c36fc330-bd69-40cd-9b04-bdcf62788c7e" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/78c55784-d07a-4886-8434-22b6e3060db7" />
 
 
-### Demo GIF 
+
 <img width="400" height="225" alt="Video Project 42 (2)" src="https://github.com/user-attachments/assets/7f1da3c8-20ee-4982-8416-de021e1e382a"/>
 
 
