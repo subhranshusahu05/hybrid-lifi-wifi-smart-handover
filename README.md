@@ -20,7 +20,8 @@ A hybrid wireless communication prototype that pairs **Li-Fi** (optical primary 
 
 
 ### Demo GIF
-<img width="400" height="225" alt="Video Project 42 (2)" src="https://github.com/user-attachments/assets/7f1da3c8-20ee-4982-8416-de021e1e382a"/>
+<img width="400" height="225" alt="FINALLL" src="https://github.com/user-attachments/assets/9d567bdf-99cc-4d56-a619-3692a5cbd867" />
+
 
 
 ### YouTube Demonstration
